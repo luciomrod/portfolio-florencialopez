@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\pc\\\\Desktop\\\\Proyectos_Dev\\\\portfolio-fl\" -Force)",
+      "Bash(Select-Object Name, FullName)",
+      "Bash(pnpm exec *)",
+      "Bash(npx -y -p typescript tsc --noEmit)"
+    ]
+  }
+}
