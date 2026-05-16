@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { Space_Grotesk } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
+import { LenisProvider } from '@/components/lenis-provider'
 import './globals.css'
 
 const spaceGrotesk = Space_Grotesk({ 
@@ -33,10 +34,15 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className="bg-[#0A0A0A]">
-      <body className={`${spaceGrotesk.variable} font-sans antialiased bg-[#0A0A0A] text-white`}>
-        {children}
-        {process.env.NODE_ENV === 'production' && <Analytics />}
+    <html lang="en" className="bg-[#0A0A0A]" suppressHydrationWarning>
+      <body
+        suppressHydrationWarning
+        className={`${spaceGrotesk.variable} font-sans antialiased bg-[#0A0A0A] text-white`}
+      >
+        <LenisProvider>
+          {children}
+          {process.env.NODE_ENV === 'production' && <Analytics />}
+        </LenisProvider>
       </body>
     </html>
   )

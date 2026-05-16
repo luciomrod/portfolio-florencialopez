@@ -4,7 +4,13 @@
       "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\pc\\\\Desktop\\\\Proyectos_Dev\\\\portfolio-fl\" -Force)",
       "Bash(Select-Object Name, FullName)",
       "Bash(pnpm exec *)",
-      "Bash(npx -y -p typescript tsc --noEmit)"
+      "Bash(npx -y -p typescript tsc --noEmit)",
+      "Bash(pnpm add *)",
+      "Bash(pnpm dev *)",
+      "PowerShell(Get-Process *)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\pc\\\\Desktop\\\\Proyectos_Dev\\\\portfolio-fl\\\\components\\\\projects\" -Recurse)",
+      "Bash(Select-Object FullName)"
     ]
   }
 }
