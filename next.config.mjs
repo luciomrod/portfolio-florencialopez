@@ -1,10 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  typescript: {
-    ignoreBuildErrors: true,
-  },
   images: {
-    unoptimized: true,
+    // Modern formats; Next serves AVIF/WebP with responsive resizing.
+    formats: ['image/avif', 'image/webp'],
   },
 }
 

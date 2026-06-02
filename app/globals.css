@@ -59,6 +59,29 @@
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
+  --animate-spotlight: spotlight 2s ease 0.75s 1 forwards;
+}
+
+/* Aceternity Spotlight — cinematic light sweep used by components/ui/spotlight.tsx */
+@keyframes spotlight {
+  0% {
+    opacity: 0;
+    transform: translate(-72%, -62%) scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -40%) scale(1);
+  }
+}
+
+/* Accessibility — tame CSS-driven animations under reduced motion.
+   Framer Motion's JS animations are handled centrally by <MotionProvider>
+   (reducedMotion="user"); this only covers the pure-CSS animations. */
+@media (prefers-reduced-motion: reduce) {
+  .animate-spotlight {
+    animation: none;
+    opacity: 1;
+  }
 }
 
 @layer base {

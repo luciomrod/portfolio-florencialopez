@@ -10,7 +10,20 @@
       "PowerShell(Get-Process *)",
       "Bash(curl -s http://localhost:3000)",
       "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\pc\\\\Desktop\\\\Proyectos_Dev\\\\portfolio-fl\\\\components\\\\projects\" -Recurse)",
-      "Bash(Select-Object FullName)"
+      "Bash(Select-Object FullName)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(tasklist)",
+      "Bash(findstr /i \"node next\")",
+      "Bash(tasklist /FI \"IMAGENAME eq node.exe\")",
+      "PowerShell(Get-NetTCPConnection *)",
+      "Bash(curl *)",
+      "PowerShell(Stop-Process *)",
+      "Bash(grep -E \"\\(projects-index|project-tile|projects-filter-bar|app[\\\\\\\\\\\\\\\\/]projects\\)\")",
+      "Bash(pnpm build *)",
+      "Bash(grep -vE 'tailwind\\\\.config\\\\.ts|\\\\.next[/\\\\\\\\]dev')",
+      "Bash(grep -oE 'style=\"[^\"]*\"[^>]{0,40}>\\(Designing immersive|Creative UX|Transforming complex\\)' .next/_snap3.html)",
+      "PowerShell(npx next build 2>&1 | Select-Object -Last 45)"
     ]
   }
 }

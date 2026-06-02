@@ -1,28 +1,19 @@
-'use client'
+import { Hero } from '@/components/home/hero'
+import { SelectedWork } from '@/components/home/selected-work'
+import { Expertise } from '@/components/home/expertise'
+import { ExperiencePhilosophy } from '@/components/home/experience-philosophy'
+import { FeaturedIndustries } from '@/components/home/featured-industries'
+import { HomeCTA } from '@/components/home/home-cta'
 
-import { CustomCursor } from '@/components/custom-cursor'
-import { NoiseOverlay } from '@/components/noise-overlay'
-import { LoadingScreen } from '@/components/loading-screen'
-import { Navigation } from '@/components/navigation'
-import { HeroSection } from '@/components/hero-section'
-import { AboutSection } from '@/components/about-section'
-import { ProjectsSection } from '@/components/projects/projects-section'
-import { ContactSection } from '@/components/contact-section'
-
-export default function Home() {
+export default function HomePage() {
   return (
     <>
-      <LoadingScreen />
-      <CustomCursor />
-      <NoiseOverlay />
-      <Navigation />
-      
-      <main className="relative cursor-none md:cursor-none">
-        <HeroSection />
-        <AboutSection />
-        <ProjectsSection />
-        <ContactSection />
-      </main>
+      <Hero />
+      <SelectedWork />
+      <Expertise />
+      <ExperiencePhilosophy />
+      <FeaturedIndustries />
+      <HomeCTA />
     </>
   )
 }

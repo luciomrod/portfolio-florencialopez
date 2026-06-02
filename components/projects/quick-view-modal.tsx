@@ -73,15 +73,15 @@ export function QuickViewModal({ project, open, onOpenChange }: Props) {
 
                     <dl className="mt-10 space-y-4 text-sm border-t border-white/10 pt-6">
                       <div className="flex justify-between gap-6">
-                        <dt className="text-white/40 text-xs tracking-[0.2em]">ROLE</dt>
+                        <dt className="text-white/55 text-xs tracking-[0.2em]">ROLE</dt>
                         <dd className="text-white/85 text-right">{project.role}</dd>
                       </div>
                       <div className="flex justify-between gap-6">
-                        <dt className="text-white/40 text-xs tracking-[0.2em]">TOOLS</dt>
+                        <dt className="text-white/55 text-xs tracking-[0.2em]">TOOLS</dt>
                         <dd className="text-white/85 text-right">{project.tools.join(', ')}</dd>
                       </div>
                       <div className="flex justify-between gap-6">
-                        <dt className="text-white/40 text-xs tracking-[0.2em]">YEAR</dt>
+                        <dt className="text-white/55 text-xs tracking-[0.2em]">YEAR</dt>
                         <dd className="text-white/85 text-right">{project.year}</dd>
                       </div>
                     </dl>

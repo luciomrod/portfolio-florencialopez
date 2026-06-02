@@ -32,9 +32,10 @@ export function IndustryFilter({ selected, onChange }: Props) {
 
   return (
     <div ref={rootRef} className="relative inline-block">
-      <button
+      <motion.button
         type="button"
         onClick={() => setOpen((o) => !o)}
+        whileTap={{ scale: 0.97 }}
         className="flex items-center gap-2 text-[11px] tracking-[0.3em] text-white/60 hover:text-white transition-colors"
         aria-haspopup="listbox"
         aria-expanded={open}
@@ -46,7 +47,7 @@ export function IndustryFilter({ selected, onChange }: Props) {
         <ChevronDown
           className={`w-3 h-3 transition-transform duration-300 ${open ? 'rotate-180' : ''}`}
         />
-      </button>
+      </motion.button>
 
       <AnimatePresence>
         {open && (
@@ -61,14 +62,21 @@ export function IndustryFilter({ selected, onChange }: Props) {
             {industries.map((i) => {
               const isActive = selected === i
               return (
-                <li key={i}>
+                <li key={i} className="relative">
+                  {isActive && (
+                    <motion.span
+                      layoutId="filter-active"
+                      className="absolute inset-0 rounded-sm bg-[#A78BFA]/10 border-l-2 border-[#A78BFA]"
+                      transition={{ type: 'spring', stiffness: 380, damping: 32 }}
+                    />
+                  )}
                   <button
                     type="button"
                     onClick={() => {
                       onChange(i)
                       setOpen(false)
                     }}
-                    className={`w-full text-left text-[11px] tracking-[0.2em] py-1.5 px-2 transition-colors ${
+                    className={`relative w-full text-left text-[11px] tracking-[0.2em] py-1.5 px-2 transition-colors ${
                       isActive ? 'text-[#A78BFA]' : 'text-white/55 hover:text-white'
                     }`}
                     aria-selected={isActive}
